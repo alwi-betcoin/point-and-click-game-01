@@ -1,0 +1,28 @@
+/* The Lanternkeeper's Study — page chrome around the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #17100a;
+  min-height: 100%;
+}
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 20px;
+  box-sizing: border-box;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #2b1d12;
+  border: 3px solid #6b4d2c;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+#hint {
+  margin: 10px 4px 0;
+  color: #a8875c;
+  font: italic 15px Georgia, serif;
+  text-align: center;
+}
